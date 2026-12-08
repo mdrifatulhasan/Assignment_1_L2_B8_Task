@@ -112,3 +112,28 @@ console.log(manager.getDetails());
 console.log(manager.getRoleInfo());
 
 // Problem 8:
+async function validateAgeAsync(age: number): Promise<string> {
+  return new Promise<string>((resolve, reject) => {
+    if (age < 18) {
+      reject(new Error("Access Denied: Must be 18 or older"));
+      return;
+    }
+    setTimeout(() => {
+      resolve("Access Granted");
+    }, 1000);
+  });
+}
+validateAgeAsync(20)
+  .then((result) => {
+    console.log(result);
+  })
+  .catch((error: unknown) => {
+    console.error(error);
+  });
+validateAgeAsync(15)
+  .then((result) => {
+    console.log(result);
+  })
+  .catch((error: unknown) => {
+    console.error(error);
+  });
