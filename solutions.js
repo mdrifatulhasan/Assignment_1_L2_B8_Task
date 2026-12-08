@@ -49,3 +49,4 @@ const courses = [
     { title: "Next.js Pro", students: 85, isPublished: true },
 ];
 console.log(getPopularCourses(courses, 80));
+// Problem 6:
