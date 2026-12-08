@@ -85,3 +85,4 @@ class Manager extends Employee {
 const manager = new Manager("Alice", 50000, "Engineering");
 console.log(manager.getDetails());
 console.log(manager.getRoleInfo());
+// Problem 8:
