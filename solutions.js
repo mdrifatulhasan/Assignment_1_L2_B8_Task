@@ -60,3 +60,4 @@ const users = [
 ];
 console.log(pluckValues(users, "name"));
 console.log(pluckValues(users, "id"));
+// Problem 7:
